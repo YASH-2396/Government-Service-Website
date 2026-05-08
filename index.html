@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seva Portal - Government Services</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+     <nav>
+        <div class="navbar">
+            <a href="#" class="logo">
+                <i class="fas fa-landmark"></i>
+                <span>Seva Portal</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home" onclick="navigateTo('home')">Home</a></li>
+                <li><a href="#services" onclick="navigateTo('services')">Services</a></li>
+                <li><a href="#contact" onclick="navigateTo('contact')">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="btn btn-primary">
+                    <i class="fas fa-user"></i>
+                    Login
+                </a>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+     </nav>
+    <!-- HERO / HOME -->
+     <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>One Potral. All Government Services</h1>
+            <p>Apply for certificates, pay bills, access schemes, and more - all in one secure platform</p>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search for services (e.g., Aadhaar, PAN, Passport)...">
+                <button class="btn btn-primary" style="margin-right: 8px;">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <div style="margin-top: 3rem; display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                <div style="background: rgba(255, 255, 255, 0.2); padding: 12px 28px; border-radius: 50px; backdrop-filter: blur(10px);">
+                    <strong>1.2 Cr+</strong> Citizens Served
+                </div>
+                <div style="background: rgba(255, 255, 255, 0.2); padding: 12px 28px; border-radius: 50px; backdrop-filter: blur(10px);">
+                    <strong>450+</strong> Services Available
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- SERVICES -->
+      <section id="services">
+        <div class="container">
+            <h2>Popular Services</h2>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                 <div class="service-caed animate-on-scroll">
+                    <div class="card-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Aadhaar Services</h3>
+                        <p>Update details, download e-Aadhaar, link mobile &amp; PAN.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem; font-size: 0.95rem; padding: 10px 20px;">Apply Now -></a>
+                    </div>
+                 </div>
+                 <!-- Card 2 -->
+                  <div class="service-card animate-on-scroll">
+                    <div class="card-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Passport Application</h3>
+                        <p>New passport, renewal, tatkaal, police clearance.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem; font-size: 0.95rem; padding: 10px 20px;">Apply Now -></a>
+                    </div>
+                  </div>
+                  <!-- Card 3 -->
+                   <div class="service-card animate-on-scroll">
+                    <div class="card-icon">
+                        <i class="fas fa-rupee-sign"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Bill Payments &amp; Taxes</h3>
+                        <p>Electricity, water, property tax, income tax filling.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem; font-size: 0.95rem; padding: 10px 20px;">Pay Now -></a>
+                    </div>
+                    </div>
+                    <!-- Card 4 -->
+                     <div class="service-card animate-on-scroll">
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Education Scholarships</h3>
+                            <p>Apply for PM Vidya, state schloarships &amp; more.</p>
+                            <a href="#" class="btn btn-primary" style="margin-top: 1rem; font-size: 0.95rem; padding: 10px 20px;">Apply Now -></a>
+                        </div>
+                     </div>
+                   </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="#" class="btn btn-primary" style="font-size: 1.1rem; padding: 16px 40px;">
+                        View All 450+ Services
+                    </a>
+                </div> 
+            </div>
+        </div>
+      </section>
+
+      <!-- STATS -->
+       <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>98%</h3>
+                    <p>Digital Application Processed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24 hrs</h3>
+                    <p>Average Approval Time</p>
+                </div>
+                <div class="stat-item">
+                    <h3>1.8 Cr</h3>
+                    <p>Monthly Active Users</p>
+                </div>
+                <div class="stat-item">
+                    <h3>4.9/5</h3>
+                    <p>Citizen Satisfaction</p>
+                </div>
+            </div>
+        </div>
+       </section>
+
+       <!-- CONTACT -->
+        <section id="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                            <input type="text" placeholder="Full Name" required>
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <input type="tel" placeholder="Phone Number">
+                        <select style="padding: 16px; border: 2px solid #ddd; border-radius: 10px; font-size: 1.05rem;">
+                            <option value="">Select Department</option>
+                            <option value="">Aadhaar &amp; PAN</option>
+                            <option value="">Passport &amp; Immigration</option>
+                            <option value="">Tax &amp; Revenue</option>
+                            <option value="">Municipal Services</option>
+                        </select>
+                        <textarea rows="5" placeholder="Describe your query or grievance..." required></textarea>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 16px; font-size: 1.1rem;">
+                            Submit Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+         <footer>
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h3>Seva Portal</h3>
+                        <p>Digital India Initiative<br>Empowering Citizens</p>
+                        <div style="margin-top: 1.5rem;">
+                            <i class="fab fa-twitter" style="margin-right: 15px; font-size: 1.4rem;"></i>
+                            <i class="fab fa-facebook" style="margin-right: 15px; font-size: 1.4rem;"></i>
+                            <i class="fab fa-youtube" style="font-size: 1.4rem;"></i>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <p style="margin-bottom: 8px;">• Track Application</p>
+                        <p style="margin-bottom: 8px;">• Grievance Redressal</p>
+                        <p style="margin-bottom: 8px;">• Download Documents</p>
+                        <p>• Helpline: 1800-XXX-XXXX</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Departments</h3>
+                        <p style="margin-bottom: 8px;">• Ministry of Home Affairs</p>
+                        <p style="margin-bottom: 8px;">• Income Tax Department</p>
+                        <p style="margin-bottom: 8px;">• UIDAI</p>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>Important</h3>
+                        <p style="margin-bottom: 8px;">• Privacy Policy</p>
+                        <p style="margin-bottom: 8px;">• Terms of Service</p>
+                        <p style="margin-bottom: 8px;">• Accessibility</p>
+                        <p>Feedback</p>
+                    </div>
+                </div>
+
+                <div style="text-align: center; border-top: 1px solid #334; padding-top: 2rem; font-size: 0.95rem;">
+                    © 2026 Government of India | All Rights Reserved<br>
+                    Made with ❤️ for Digital India
+                </div>
+            </div>
+        </footer>
+</body>
+</html>
